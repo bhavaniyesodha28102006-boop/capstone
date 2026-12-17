@@ -1,0 +1,32 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, Arial, sans-serif; font-size: 17px; background: #f2f6f8; color: #1d2b36; }
+.navbar { display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center; padding: 14px 24px; background: #0f6e6e; color: #fff; }
+.navbar nav { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.navbar .btn { background: #fff; color: #0f6e6e; }
+.brand { color: #fff; text-decoration: none; font-size: 1.3rem; font-weight: 700; }
+.container { max-width: 800px; margin: 28px auto; padding: 0 16px; }
+h1 { margin-bottom: 16px; }
+.panel { max-width: 420px; margin: 0 auto; background: #fff; padding: 24px; border-radius: 12px; box-shadow: 0 2px 10px #0001; display: flex; flex-direction: column; gap: 14px; }
+.field { display: flex; flex-direction: column; gap: 4px; font-weight: 600; }
+.field input, .field select { padding: 10px; border: 1px solid #b9c7cf; border-radius: 8px; font-size: 1rem; }
+.btn { display: inline-block; border: 0; border-radius: 8px; padding: 9px 14px; background: #0f6e6e; color: #fff; font-size: 0.95rem; cursor: pointer; text-decoration: none; text-align: center; }
+.btn.secondary { background: #e3eaee; color: #1d2b36; }
+.btn.danger { background: #fbe4e4; color: #a61b1b; }
+.btn:disabled { opacity: 0.6; cursor: default; }
+.error { color: #b91c1c; font-weight: 400; }
+.alert { background: #fbe4e4; color: #a61b1b; padding: 10px; border-radius: 8px; margin-bottom: 12px; }
+.reminder { background: #fff3cd; border: 2px solid #e0a100; padding: 14px; border-radius: 10px; margin-bottom: 16px; }
+.tabs { display: flex; gap: 8px; margin-bottom: 16px; }
+.list { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+.card { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; background: #fff; padding: 16px; border-radius: 12px; border-left: 6px solid #2563eb; box-shadow: 0 2px 8px #0001; overflow-wrap: anywhere; }
+.card.due-now { border-left-color: #e0a100; background: #fffaeb; }
+.card.missed { border-left-color: #dc2626; }
+.card.taken { border-left-color: #16a34a; }
+.time { font-weight: 700; color: #0f6e6e; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.badge { padding: 4px 12px; border-radius: 20px; font-size: 0.85rem; font-weight: 700; }
+.badge.upcoming { background: #dbeafe; color: #1e40af; }
+.badge.due-now { background: #fde68a; color: #854d0e; }
+.badge.missed { background: #fee2e2; color: #991b1b; }
+.badge.taken { background: #dcfce7; color: #166534; }
+footer { text-align: center; color: #667; font-size: 0.85rem; padding: 24px; }
