@@ -38,6 +38,9 @@ export default function App() {
         </Routes>
       </main>
       <footer>For learning purposes only. Not a medical product.</footer>
+      <footer>
+          <p>© 2026 Medicine Reminder Portal by <b>bhavani</b>, All rights reserved.</p> 
+      </footer>
     </>
   );
 }
